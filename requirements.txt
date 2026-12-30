@@ -1,0 +1,2 @@
+# External Python dependency; tkinter is supplied by the Python installation.
+pyserial==3.5
